@@ -1,0 +1,41 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e") no-repeat center center fixed;
+    background-size: cover;
+    color: white;
+  }
+  
+  .container {
+    background: rgba(0,0,0,0.7);
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 800px;
+    border-radius: 10px;
+  }
+  
+  h2 { text-align: center; }
+  
+  input, button {
+    padding: 10px;
+    margin: 5px 0;
+    border-radius: 5px;
+    border: none;
+  }
+  
+  button {
+    background-color: #00a8ff;
+    color: white;
+    cursor: pointer;
+  }
+  
+  button:hover { background-color: #0097e6; }
+  
+  audio { width: 100%; margin-top: 10px; }
+  
+  .song { background: rgba(255,255,255,0.1); padding: 10px; margin: 10px 0; border-radius: 10px; }
+  
+  @media screen and (max-width: 600px) {
+    audio { width: 100%; }
+    .song img { width: 100%; }
+  }
